@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37314.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiWithPagination", "ApiWithPagination.csproj", "{589A545F-D5C4-43B9-B4EF-04665F33851D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{589A545F-D5C4-43B9-B4EF-04665F33851D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{589A545F-D5C4-43B9-B4EF-04665F33851D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{589A545F-D5C4-43B9-B4EF-04665F33851D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{589A545F-D5C4-43B9-B4EF-04665F33851D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F17DA04-E5A1-4F97-8D18-674474F839DC}
+	EndGlobalSection
+EndGlobal
